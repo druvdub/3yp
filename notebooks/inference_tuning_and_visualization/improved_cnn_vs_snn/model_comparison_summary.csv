@@ -1,0 +1,9 @@
+Model,Type,F1 Score,Precision,Recall,Benign F1,Benign Precision,Benign Recall,Malicious F1,Malicious Precision,Malicious Recall,Class_0 F1,Class_0 Precision,Class_0 Recall,Class_1 F1,Class_1 Precision,Class_1 Recall,Class_2 F1,Class_2 Precision,Class_2 Recall,Class_3 F1,Class_3 Precision,Class_3 Recall,Class_4 F1,Class_4 Precision,Class_4 Recall,Class_5 F1,Class_5 Precision,Class_5 Recall,Avg Spikes/Neuron,Active Neurons (%),Spike Rate (Hz),Energy Efficiency
+Standard CNN,CNN,0.9546,0.0000,0.0000,0.9528,0.9944,0.9145,0.9564,0.9209,0.9948,,,,,,,,,,,,,,,,,,,,,,
+AbstractCNN,CNN,0.9542,0.0000,0.0000,0.9533,0.9711,0.9362,0.9550,0.9384,0.9722,,,,,,,,,,,,,,,,,,,,,,
+MultiClass CNN,CNN_Multi,0.9159,0.0000,0.0000,,,,,,,0.7161,0.8792,0.6040,0.9955,0.9990,0.9920,0.9975,0.9980,0.9970,0.9990,0.9985,0.9995,0.9982,0.9990,0.9975,0.7891,0.6932,0.9160,,,,
+BasicSNN - Rate,SNN_Rate,0.9557,0.0000,0.0000,0.9540,0.9939,0.9172,0.9574,0.9231,0.9943,,,,,,,,,,,,,,,,,,,0.2686,34.82,268.62,3.5577
+BasicSNN - Latency,SNN_Temporal,0.9532,0.0000,0.0000,0.9515,0.9892,0.9165,0.9549,0.9222,0.9900,,,,,,,,,,,,,,,,,,,0.1900,50.79,190.00,5.0168
+SNNClassifier,SNN_Standard,0.9492,0.0000,0.0000,0.9485,0.9634,0.9340,0.9500,0.9360,0.9645,,,,,,,,,,,,,,,,,,,0.1839,30.19,183.89,5.1619
+BinarisedSNN,SNN_Rate,0.9542,0.0000,0.0000,0.9530,0.9806,0.9268,0.9555,0.9306,0.9817,,,,,,,,,,,,,,,,,,,0.5203,52.03,520.28,1.8341
+SNNClassifier - MultiClass,SNN_Standard,0.9028,0.0000,0.0000,,,,,,,0.7107,0.7366,0.6865,0.9942,1.0000,0.9885,0.9957,1.0000,0.9915,0.9890,0.9851,0.9930,0.9985,0.9980,0.9990,0.7287,0.7020,0.7575,0.1781,26.88,178.12,5.0687

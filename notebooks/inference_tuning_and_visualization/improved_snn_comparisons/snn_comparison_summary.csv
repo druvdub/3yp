@@ -1,0 +1,6 @@
+Model,Accuracy,F1 Score,Avg Spikes,Active Neurons (%),Spike Rate (Hz),Energy Efficiency
+BasicSNN - Rate,0.9557,0.9557,0.2686,34.82,268.62,3.5580
+BasicSNN - Latency,0.9533,0.9532,0.1900,50.79,190.00,5.0172
+SNNClassifier,0.9493,0.9492,0.1839,30.19,183.89,5.1620
+BinarisedSNN,0.9543,0.9542,0.5203,52.03,520.28,1.8341
+SNNClassifier - MultiClass,0.9027,0.9028,0.1781,26.88,178.12,5.0678
